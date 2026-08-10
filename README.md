@@ -1,45 +1,53 @@
 # Hi, I'm Ganesh Kumar 👋
 
-### Data Analyst | Python Backend Developer | Django & FastAPI
+## Python Developer | Backend Developer | Django • FastAPI • REST APIs | SQL
 
-I'm a B.Tech Mechanical Engineering graduate (2023) transitioning into software and data roles. I enjoy building practical applications, REST APIs, dashboards, and data-driven solutions.
+I am a 2023 B.Tech Mechanical Engineering graduate transitioning into software development, with hands-on practice building backend APIs and data-focused projects. I am currently focused on strengthening Python backend development, API design, and database skills for entry-level software roles.
 
-- 🔭 Currently building projects with **Python, Django, FastAPI, SQL, Power BI, and PostgreSQL**
-- 🌱 Improving my skills in **Data Analytics, Backend Development, DSA, and system design**
-- 💼 Open to **Data Analyst, Python Developer, Django/FastAPI Backend Developer** opportunities
-- 🛠️ Interested in building real-world products that solve practical problems
+## Technical Skills
 
-## 🧰 Tech Stack
+Python, Django, FastAPI, REST APIs, SQL, PostgreSQL, MongoDB, Flask, Power BI, Excel, Pandas, NumPy, Matplotlib, Seaborn, Machine Learning basics
 
-**Languages:** Python, SQL, JavaScript, HTML, CSS  
-**Backend:** Django, Django REST Framework, FastAPI, REST APIs  
-**Data:** Pandas, NumPy, Matplotlib, Power BI, Excel, DAX  
-**Databases:** PostgreSQL, MySQL, SQLite  
-**Tools:** Git, GitHub, Jupyter Notebook, VS Code
+## Backend Development
 
-## 🚀 Featured Projects
+- Built REST APIs for CRUD-based applications
+- Working with Django and FastAPI for backend development
+- Focused on API structure, request/response handling, validation, and clean project organization
 
-### 📊 Sales Insights Dashboard
-Power BI dashboard built to analyze sales performance, trends, products, customers, and key business metrics using a large sales dataset.
+## Databases
 
-### 🚀 SpaceX Falcon 9 Landing Prediction
-Data science project using Python and machine learning to analyze Falcon 9 launch data and predict first-stage landing outcomes.
+- PostgreSQL
+- MongoDB
+- SQL query writing and data handling
 
-### 🏠 Bangalore Real Estate Price Prediction
-Machine learning project for predicting Bangalore property prices using data preprocessing, feature engineering, and regression techniques.
+## Data & Machine Learning Skills
 
-### 🔌 Student Management REST API
-RESTful backend built with **Python, Django, Django REST Framework, and SQLite**, implementing API endpoints for student management.
+- Power BI dashboards
+- Data analysis with Python libraries
+- Machine learning fundamentals
 
-## 📈 What I'm Working Toward
+## Featured Projects
 
-I'm focused on becoming a strong software professional by combining **data analysis + Python backend development** and building production-oriented projects.
+### Student Management REST API
 
-## 🤝 Connect With Me
+A backend API project for managing student records with REST endpoints and database integration.
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/vaddeganeshkumar/)
-- 🐙 [GitHub](https://github.com/vaddeganeshkumar-ai)
+### Task Manager FastAPI
 
----
+A FastAPI-based task management API focused on backend CRUD operations and API development.
 
-⭐ Thanks for visiting my profile!
+### Sales Insights Dashboard
+
+A Power BI dashboard project for analyzing sales data and presenting business insights through visuals.
+
+## Current Focus
+
+- Improving backend development with Python, Django, and FastAPI
+- Writing better SQL and database queries
+- Building and refining portfolio projects
+- Preparing for entry-level backend and Python developer roles
+
+## Contact
+
+LinkedIn: https://linkedin.com/in/vaddeganeshkumar  
+GitHub: https://github.com/vaddeganeshkumar-ai
